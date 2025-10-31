@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motivational Quote Generator</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Motivational Quote Generator</h1>
+      <p class="subtitle">Enter a theme and get a fresh, short motivational quote.</p>
+      <form id="quote-form">
+        <input id="theme" name="theme" type="text" placeholder="e.g., discipline, hard work, focus" maxlength="80" required />
+        <button id="generate" type="submit">Generate</button>
+      </form>
+      <div id="status" aria-live="polite"></div>
+      <section id="result" class="card" hidden>
+        <p id="quote"></p>
+        <div class="actions">
+          <button id="another">Another quote</button>
+          <button id="copy">Copy</button>
+        </div>
+      </section>
+      <footer>
+        <a href="/health" target="_blank" rel="noopener noreferrer">Health</a>
+      </footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+  </html>
+
+
